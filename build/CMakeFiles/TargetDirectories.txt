@@ -1,4 +1,0 @@
-/home/yaowan/workspace/project-template/build/CMakeFiles/math_utils.dir
-/home/yaowan/workspace/project-template/build/CMakeFiles/app.dir
-/home/yaowan/workspace/project-template/build/CMakeFiles/edit_cache.dir
-/home/yaowan/workspace/project-template/build/CMakeFiles/rebuild_cache.dir

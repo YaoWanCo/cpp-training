@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/yaowan/workspace/project-template/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
